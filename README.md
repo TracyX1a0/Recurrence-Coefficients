@@ -1,6 +1,6 @@
 # The Exploration into the Coefficient Patterns of Different Recursive Equations
 
-Pioneer mathematics research | July 2025
+Pioneer Mathematics Research | March–August 2025
 
 ## My contribution
 
