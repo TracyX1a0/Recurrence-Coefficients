@@ -1,13 +1,8 @@
 # The Exploration into the Coefficient Patterns of Different Recursive Equations
 
-Pioneer Mathematics Research | March–August 2025
+Pioneer Mathematics Research · March–August 2025
 
-## Research Overview
-
-- Explored coefficient patterns in polynomial expansions using Mathematica, beginning with Fibonacci numbers and the golden ratio.
-- Used recurrence relations and mathematical induction to generalize the patterns to other recursive sequences.
-
-## Materials
+The paper investigates how recurrence sequences appear in the coefficients of polynomial power expansions, beginning with Fibonacci numbers and the golden ratio and extending to Narayana and Tribonacci sequences.
 
 - [Research paper (PDF)](Pioneer-Mathematics.pdf)
 
