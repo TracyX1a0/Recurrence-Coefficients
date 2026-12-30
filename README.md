@@ -2,7 +2,7 @@
 
 Pioneer Mathematics Research | March–August 2025
 
-## My contribution
+## Research Overview
 
 - Explored coefficient patterns in polynomial expansions using Mathematica, beginning with Fibonacci numbers and the golden ratio.
 - Used recurrence relations and mathematical induction to generalize the patterns to other recursive sequences.
