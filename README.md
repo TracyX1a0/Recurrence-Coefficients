@@ -1,8 +1,10 @@
 # The Exploration into the Coefficient Patterns of Different Recursive Equations
 
-Pioneer Mathematics Research · March–August 2025
+Pioneer Mathematics Research
 
-The paper investigates how recurrence sequences appear in the coefficients of polynomial power expansions, beginning with Fibonacci numbers and the golden ratio and extending to Narayana and Tribonacci sequences.
+For the golden ratio $\phi$ satisfying $\phi^2=\phi+1$, the coefficients in powers such as $\phi^3=2\phi+1$ and $\phi^4=3\phi+2$ follow the Fibonacci sequence (p. 2).
+
+The paper extends the examination of coefficient patterns to Narayana and Tribonacci sequences, studies recurrence relations and induction, and considers more general equations of the form $x^n=x^k+1$ (abstract, p. 1).
 
 - [Research paper (PDF)](Pioneer-Mathematics.pdf)
 
